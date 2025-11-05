@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+oracle:
+image: gvenzl/oracle-xe:18.4.0
+environment:
+ORACLE_PASSWORD: oracle
+ORACLE_CHARACTERSET: AL32UTF8
+ports:
+  - "1521:1521"
+volumes:
+  - oracle-data:/opt/oracle/oradata
+
+
+volumes:
+oracle-data:
